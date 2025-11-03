@@ -1,5 +1,5 @@
 {
-  "name": "docfork",
+  "name": "@iflow-mcp/docfork-mcp",
   "version": "1.0.0",
   "description": "Up-to-date documentation to 9,000+ libraries for devs and AI agents.",
   "mcpName": "com.docfork/docfork-mcp",
